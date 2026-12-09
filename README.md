@@ -1,2 +1,42 @@
-# Website124-web.github.io
-Personal portfolio website for SITE 1101 – Project 4.
+# SITE 1101 Personal Portfolio
+
+A personal portfolio website with a dark, neon-turquoise, game-style interface. This stage is a static site built with HTML, CSS, and vanilla JavaScript. It does not include the interactive game yet.
+
+Personal details and the portrait are placeholders. Replace the dashed boxes and the portrait file with your own information. Do not leave invented biography text in the pages.
+
+## Project structure
+
+```text
+index.html          Home page: name, introduction, photo, and links
+about.html          Profile page: identity fields and longer notes
+projects.html       Three empty project slots
+css/styles.css      Shared layout, color, and responsive rules
+js/main.js          Mobile menu behavior for the shared navigation
+images/             Portrait placeholder and favicon
+```
+
+## How the pages fit together
+
+Each HTML file is a complete page. The header and footer are copied onto every page so the navigation stays available without a framework or a build step. The current page is marked with `aria-current="page"`.
+
+`css/styles.css` is linked from every page. It provides the dark HUD layout, the turquoise accent, the panel frames, and the desktop and mobile layouts. At narrow widths the navigation links move into a menu opened by the Menu button.
+
+`js/main.js` only opens and closes that menu. It sets `aria-expanded` on the button, closes the menu after a link is chosen, and closes it on Escape or when the window becomes wide again. There is no game logic in this file.
+
+The GitHub icon in the header, and the GitHub link in the footer, both open this repository:
+
+https://github.com/website124-web/website124-web.github.io
+
+## Placeholders
+
+- Bracketed text inside a dashed box, such as `[Your name]`, is a slot for your own words.
+- `images/portrait-placeholder.svg` is a labeled frame, not a photograph. Replace it when you have a photo you want to publish.
+- Project slots 01–03 are empty cards. Add a real title, description, technologies, and URL only when you have that project.
+
+## View the site locally
+
+Open `index.html` in a browser, or start a static server from this folder and visit the local address. Page links use relative paths, so the same files work on GitHub Pages from the repository root.
+
+## Not in this stage
+
+The interactive RPG is intentionally not built yet. The game-style treatment is visual only: panels, labels, and navigation.

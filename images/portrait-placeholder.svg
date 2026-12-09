@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" fill="none">
+  <rect width="480" height="600" fill="#0c1622"/>
+  <rect x="16" y="16" width="448" height="568" stroke="#2ee6d6" stroke-opacity="0.85" stroke-width="2"/>
+  <path d="M16 48 V16 H48" stroke="#2ee6d6" stroke-width="4"/>
+  <path d="M432 16 H464 V48" stroke="#2ee6d6" stroke-width="4"/>
+  <path d="M16 552 V584 H48" stroke="#2ee6d6" stroke-width="4"/>
+  <path d="M432 584 H464 V552" stroke="#2ee6d6" stroke-width="4"/>
+  <circle cx="240" cy="230" r="72" stroke="#2ee6d6" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M240 158 V302 M168 230 H312" stroke="#2ee6d6" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="240" y="390" text-anchor="middle" fill="#2ee6d6" font-family="Segoe UI, sans-serif" font-size="28" letter-spacing="6">PHOTO</text>
+  <text x="240" y="428" text-anchor="middle" fill="#d7fff8" font-family="Segoe UI, sans-serif" font-size="22" letter-spacing="3">PLACEHOLDER</text>
+  <text x="240" y="470" text-anchor="middle" fill="#8eb0ac" font-family="Segoe UI, sans-serif" font-size="16">Replace this file</text>
+</svg>

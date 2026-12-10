@@ -1,6 +1,6 @@
 # SITE 1101 Personal Portfolio
 
-A personal portfolio website for Qabil Huseynli with a dark, neon-turquoise, game-style interface. The Home page features a brief introduction, personal interests, and player statistics. The About page now includes a character profile, education progression, programming skill tree, languages, and personal favorites. The Projects page and interactive game remain for later development.
+A personal portfolio website for Qabil Huseynli with a dark, neon-turquoise, game-style interface. The Home page features a brief introduction, personal interests, and player statistics. The About page includes a character profile, education progression, programming skill tree, languages, and personal favorites. The Projects page presents three SITE 1101 Team 50 projects as RPG-style quest cards. The interactive RPG game remains for later development.
 
 The portrait remains a placeholder. Do not add invented biography text or project details.
 
@@ -9,7 +9,7 @@ The portrait remains a placeholder. Do not add invented biography text or projec
 ```text
 index.html          Home page: introduction, portrait placeholder, interests, and player statistics
 about.html          About page: character profile, education, programming, languages, and favorites
-projects.html       Three empty project slots
+projects.html       Three Team 50 project quest cards
 css/styles.css      Shared layout, color, and responsive rules
 js/main.js          Mobile menu behavior for the shared navigation
 images/             Portrait placeholder and favicon
@@ -30,7 +30,7 @@ https://github.com/website124-web/website124-web.github.io
 ## Placeholders
 
 - `images/portrait-placeholder.svg` is a labeled frame, not a photograph. Replace it when you have a photo you want to publish.
-- Project slots 01–03 are empty cards. Add a real title, description, technologies, and URL only when you have that project.
+- Project illustrations on the Projects page are temporary placeholders for future photographs.
 
 ## View the site locally
 
@@ -38,4 +38,4 @@ Open `index.html` in a browser, or start a static server from this folder and vi
 
 ## Not in this stage
 
-The interactive RPG is intentionally not built yet. The game-style treatment is visual only: panels, labels, and navigation.
+The interactive RPG is intentionally not built yet. The game-style treatment is visual only: panels, labels, quest cards, and navigation.

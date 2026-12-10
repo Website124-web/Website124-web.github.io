@@ -932,13 +932,170 @@ main {
   grid-template-columns: 1fr;
 }
 
-.project-card .slot-index {
+.quest-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 1.15rem;
+  overflow: hidden;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.quest-card:hover {
+  border-color: var(--line-strong);
+  box-shadow: 0 20px 46px rgba(0, 0, 0, 0.38);
+  transform: translateY(-4px);
+}
+
+.quest-art {
+  position: relative;
+  margin: -1.15rem -1.15rem 1rem;
+  overflow: hidden;
+  background-color: #091a23;
+  border-bottom: 1px solid var(--line);
+}
+
+.quest-art::after {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(46, 230, 214, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46, 230, 214, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+  content: "";
+  pointer-events: none;
+}
+
+.quest-card--circuits .quest-art {
+  background-color: #0a1c24;
+}
+
+.quest-card--hour .quest-art {
+  background-color: #0b1828;
+}
+
+.quest-card--robotics .quest-art {
+  background-color: #0a2022;
+}
+
+.quest-art svg {
+  display: block;
+  width: 100%;
+  aspect-ratio: 480 / 220;
+  fill: none;
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.quest-art svg text {
+  fill: var(--muted);
+  stroke: none;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.quest-art figcaption {
+  position: absolute;
+  right: 0.55rem;
+  bottom: 0.4rem;
+  z-index: 1;
+  padding: 0.1rem 0.35rem;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(7, 16, 22, 0.82);
+}
+
+.quest-card__body {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+}
+
+.quest-card__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.quest-number,
+.team-badge {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.quest-number {
+  color: var(--accent);
+}
+
+.team-badge {
+  padding: 0.15rem 0.45rem;
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+.quest-card h2 {
+  margin-bottom: 0.65rem;
+  font-size: 1.08rem;
+  line-height: 1.35;
+  text-transform: none;
+}
+
+.quest-card__body > p {
+  margin-bottom: 1rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.quest-contribution {
+  margin: auto 0 1rem;
+  padding: 0.65rem 0.75rem;
+  background: rgba(46, 230, 214, 0.055);
+  border-left: 2px solid var(--accent);
+}
+
+.quest-contribution .meta-label,
+.quest-tags > .meta-label {
   margin-bottom: 0.35rem;
 }
 
-.meta-row {
-  margin: 0.85rem 0 0;
+.quest-contribution p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.88rem;
+}
+
+.quest-tags {
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(46, 230, 214, 0.2);
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag-list li {
+  padding: 0.2rem 0.45rem;
   color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.35;
+  background: rgba(46, 230, 214, 0.06);
+  border: 1px solid rgba(46, 230, 214, 0.24);
 }
 
 .meta-label {

@@ -2,7 +2,7 @@
 
 A personal portfolio website for Qabil Huseynli with a dark, neon-turquoise, game-style interface. The Home page features a brief introduction, personal interests, and player statistics. The About page includes a character profile, education progression, programming skill tree, languages, personal favorites, and the interactive "Explore My Portfolio" quest system. The Projects page presents three SITE 1101 Team 50 projects as RPG-style quest cards. The interactive RPG game remains for later development.
 
-The portrait remains a placeholder. Do not add invented biography text or project details.
+The profile and project photographs use the supplied JPEGs in `images/`.
 
 ## Project structure
 
@@ -13,7 +13,7 @@ projects.html       Three Team 50 project quest cards
 css/styles.css      Shared layout, color, and responsive rules
 js/main.js          Mobile menu behavior for the shared navigation
 js/portfolio-quests.js About-page quest progress, persistence, and achievement
-images/             Portrait placeholder and favicon
+images/             Profile and project photographs, plus favicon
 ```
 
 ## How the pages fit together
@@ -30,8 +30,8 @@ https://github.com/website124-web/website124-web.github.io
 
 ## Placeholders
 
-- `images/portrait-placeholder.svg` is a labeled frame, not a photograph. Replace it when you have a photo you want to publish.
-- Project illustrations on the Projects page are temporary placeholders for future photographs.
+- `images/profile.jpeg` is used on the Home and About pages.
+- `images/project1.jpeg`, `images/project2.jpeg`, and `images/project3.jpeg` are used in their corresponding Projects quest cards.
 
 ## View the site locally
 

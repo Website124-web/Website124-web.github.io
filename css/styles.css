@@ -1252,21 +1252,11 @@ main {
 
 .quest-art {
   position: relative;
+  aspect-ratio: 16 / 10;
   margin: -1.15rem -1.15rem 1rem;
   overflow: hidden;
   background-color: #091a23;
   border-bottom: 1px solid var(--line);
-}
-
-.quest-art::after {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(46, 230, 214, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(46, 230, 214, 0.07) 1px, transparent 1px);
-  background-size: 24px 24px;
-  content: "";
-  pointer-events: none;
 }
 
 .quest-card--circuits .quest-art {
@@ -1281,37 +1271,14 @@ main {
   background-color: #0a2022;
 }
 
-.quest-art svg {
+.quest-art__image {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
-  aspect-ratio: 480 / 220;
-  fill: none;
-  stroke: var(--accent);
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 2;
-}
-
-.quest-art svg text {
-  fill: var(--muted);
-  stroke: none;
-  font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 2px;
-}
-
-.quest-art figcaption {
-  position: absolute;
-  right: 0.55rem;
-  bottom: 0.4rem;
-  z-index: 1;
-  padding: 0.1rem 0.35rem;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  background: rgba(7, 16, 22, 0.82);
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 
 .quest-card__body {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About · Portfolio</title>
-  <meta name="description" content="About page for the SITE 1101 portfolio. Personal details are placeholders.">
+  <meta name="description" content="Qabil Huseynli's character profile, education, programming, languages, and personal favorites.">
   <meta name="theme-color" content="#071016">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
@@ -47,56 +47,169 @@
     <header class="page-intro">
       <p class="eyebrow">Character profile</p>
       <h1>About</h1>
-      <p>Use this page for your own background. Every dashed box is waiting for text you choose to publish.</p>
     </header>
 
     <section class="profile" aria-labelledby="identity-title">
       <figure class="photo-slot panel">
         <img src="images/portrait-placeholder.svg" width="480" height="600" alt="Photograph placeholder. Replace this image with your own photo.">
-        <figcaption>Photograph placeholder. Replace images/portrait-placeholder.svg, or point this image at a new file in the images folder.</figcaption>
+        <figcaption>Photograph placeholder</figcaption>
       </figure>
 
-      <div class="panel">
-        <h2 id="identity-title">Identity</h2>
+      <div class="panel profile-card">
+        <p class="eyebrow">Player identity</p>
+        <h2 id="identity-title">Character profile</h2>
         <dl class="stat-list">
           <div>
             <dt>Name</dt>
-            <dd class="placeholder">[Your name]</dd>
+            <dd>Qabil Huseynli</dd>
           </div>
           <div>
-            <dt>Program</dt>
-            <dd class="placeholder">[Your program or major]</dd>
+            <dt>University</dt>
+            <dd>ADA University</dd>
+          </div>
+          <div>
+            <dt>Major</dt>
+            <dd>Computer Science</dd>
           </div>
           <div>
             <dt>Year</dt>
-            <dd class="placeholder">[Your year of study]</dd>
+            <dd><span class="level-tag">Level 01</span> First year</dd>
           </div>
           <div>
-            <dt>Focus</dt>
-            <dd class="placeholder">[Topics, skills, or roles you want to highlight]</dd>
-          </div>
-          <div>
-            <dt>Contact</dt>
-            <dd class="placeholder">[Email or other contact you choose to publish]</dd>
+            <dt>Career interests</dt>
+            <dd>Data science · Applied mathematics</dd>
           </div>
         </dl>
       </div>
     </section>
 
-    <div class="note-grid">
-      <section class="panel">
-        <h2>Background</h2>
-        <p class="placeholder">[A short biography in your own words.]</p>
+    <section class="panel education" aria-labelledby="education-title">
+      <div class="about-section-heading">
+        <p class="eyebrow">Quest log</p>
+        <h2 id="education-title">Education progression</h2>
+      </div>
+      <ol class="education-timeline">
+        <li class="education-step">
+          <span class="education-step__marker" aria-hidden="true">01</span>
+          <div class="education-step__card">
+            <p class="eyebrow">Previous school</p>
+            <h3>Zekalar Lyceum</h3>
+          </div>
+        </li>
+        <li class="education-step">
+          <span class="education-step__marker" aria-hidden="true">02</span>
+          <div class="education-step__card">
+            <p class="eyebrow">Previous school</p>
+            <h3>ADA School</h3>
+          </div>
+        </li>
+        <li class="education-step education-step--current">
+          <span class="education-step__marker" aria-hidden="true">03</span>
+          <div class="education-step__card">
+            <p class="eyebrow">Currently studying · Level 01</p>
+            <h3>ADA University</h3>
+          </div>
+        </li>
+      </ol>
+      <div class="subject-row">
+        <p class="eyebrow">Favorite subjects</p>
+        <ul class="subject-list">
+          <li class="subject-chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6m-9 0h9v9M5 7h3m-3 5h3m-3 5h3"/></svg>
+            Mathematics
+          </li>
+          <li class="subject-chip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M4.93 4.93l2.12 2.12m9.9 9.9 2.12 2.12M2 12h3m14 0h3M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12"/></svg>
+            Physics
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="about-learning">
+      <section class="panel skill-tree" aria-labelledby="programming-title">
+        <div class="about-section-heading">
+          <p class="eyebrow">Skill tree</p>
+          <h2 id="programming-title">Programming</h2>
+        </div>
+        <div class="skill-tree__diagram">
+          <div class="skill-tree__root">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg>
+            <span>Programming</span>
+          </div>
+          <ul class="skill-tree__branches">
+            <li class="skill-node">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg>
+              <span><strong>Python</strong><small>Currently learning</small></span>
+            </li>
+            <li class="skill-node">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg>
+              <span><strong>Java</strong><small>Currently learning some Java</small></span>
+            </li>
+          </ul>
+        </div>
       </section>
-      <section class="panel">
-        <h2>Studies</h2>
-        <p class="placeholder">[What you are studying, and what you want to learn next.]</p>
-      </section>
-      <section class="panel">
-        <h2>Interests</h2>
-        <p class="placeholder">[Interests or activities you want visitors to know about.]</p>
+
+      <section class="panel languages" aria-labelledby="languages-title">
+        <div class="about-section-heading">
+          <p class="eyebrow">Communication</p>
+          <h2 id="languages-title">Languages</h2>
+        </div>
+        <ul class="language-grid">
+          <li class="language-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.7A2.5 2.5 0 0 1 4 12.5z"/><path d="M8 8h8M8 11h5"/></svg>
+            <span>Azerbaijani</span>
+          </li>
+          <li class="language-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.7A2.5 2.5 0 0 1 4 12.5z"/><path d="M8 8h8M8 11h5"/></svg>
+            <span>Turkish</span>
+          </li>
+          <li class="language-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.7A2.5 2.5 0 0 1 4 12.5z"/><path d="M8 8h8M8 11h5"/></svg>
+            <span>English</span>
+          </li>
+          <li class="language-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.7A2.5 2.5 0 0 1 4 12.5z"/><path d="M8 8h8M8 11h5"/></svg>
+            <span>German <small>Some German</small></span>
+          </li>
+        </ul>
       </section>
     </div>
+
+    <section class="favorites" aria-labelledby="favorites-title">
+      <div class="about-section-heading">
+        <p class="eyebrow">Personal loadout</p>
+        <h2 id="favorites-title">Favorites</h2>
+      </div>
+      <ul class="favorite-grid">
+        <li class="favorite-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h6v17H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-6v17h6a2 2 0 0 1 2 2zM7 7h2m-2 3h2m6-3h2m-2 3h2"/></svg>
+          <span class="favorite-card__type">Favorite book</span>
+          <strong>The Idiot</strong>
+          <small>Fyodor Dostoevsky</small>
+        </li>
+        <li class="favorite-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.5-1 10-10a2.12 2.12 0 0 0-3-3l-10 10zM14 7l3 3M4 20h16"/></svg>
+          <span class="favorite-card__type">Favorite author</span>
+          <strong>Victor Hugo</strong>
+        </li>
+        <li class="favorite-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v14H3zM3 7l2-4h18l-2 4M8 3l2 4m4-4 2 4m4-4 2 4"/></svg>
+          <span class="favorite-card__type">Favorite film</span>
+          <strong>V for Vendetta</strong>
+        </li>
+        <li class="favorite-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h12v10H4zM16 11l5-3v10l-5-3M7 5l2-2m4 2 2-2"/></svg>
+          <span class="favorite-card__type">Favorite director</span>
+          <strong>Stanley Kubrick</strong>
+        </li>
+        <li class="favorite-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 7 3 2-1 4h-4L8 9m2 4-2 4m6-4 3 4m-2-8 3-1"/></svg>
+          <span class="favorite-card__type">Favorite football club</span>
+          <strong>FC Bayern Munich</strong>
+        </li>
+      </ul>
+    </section>
   </main>
 
   <!-- Shared footer: keep this block the same on index.html and projects.html. -->
@@ -104,7 +217,6 @@
     <div class="site-footer__inner">
       <div>
         <p>Qabil Huseynli · SITE 1101 portfolio</p>
-        <p>Text in dashed boxes and the portrait frame are placeholders. Replace them with your own information and photograph.</p>
       </div>
       <a href="https://github.com/website124-web/website124-web.github.io" target="_blank" rel="noopener noreferrer">GitHub repository (opens in a new tab)</a>
     </div>

@@ -545,6 +545,378 @@ main {
   stroke-width: 1.5;
 }
 
+.profile-card .eyebrow {
+  margin-bottom: 0.3rem;
+}
+
+.level-tag {
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0.05rem 0.4rem;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  border: 1px solid var(--line);
+}
+
+.education {
+  margin-top: var(--space);
+}
+
+.about-section-heading {
+  margin-bottom: 1rem;
+}
+
+.about-section-heading .eyebrow {
+  margin-bottom: 0.2rem;
+}
+
+.about-section-heading h2 {
+  margin-bottom: 0;
+}
+
+.education-timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.education-timeline::before {
+  position: absolute;
+  top: 0.65rem;
+  right: 16.66%;
+  left: 16.66%;
+  border-top: 1px solid var(--line-strong);
+  content: "";
+}
+
+.education-step {
+  position: relative;
+  min-width: 0;
+  padding-top: 1.5rem;
+}
+
+.education-step__marker {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 50%;
+  display: grid;
+  width: 1.35rem;
+  height: 1.35rem;
+  place-items: center;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  transform: translateX(-50%);
+}
+
+.education-step--current .education-step__marker {
+  color: var(--accent-ink);
+  background: var(--accent);
+  box-shadow: 0 0 14px rgba(46, 230, 214, 0.35);
+}
+
+.education-step__card {
+  height: 100%;
+  min-height: 7rem;
+  padding: 1rem;
+  background: rgba(46, 230, 214, 0.045);
+  border: 1px solid var(--line);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.education-step__card:hover {
+  border-color: var(--line-strong);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  transform: translateY(-3px);
+}
+
+.education-step__card .eyebrow {
+  margin-bottom: 0.4rem;
+  font-size: 0.65rem;
+}
+
+.education-step__card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.subject-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(46, 230, 214, 0.18);
+}
+
+.subject-row > .eyebrow {
+  margin: 0;
+}
+
+.subject-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.subject-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  border: 1px solid rgba(46, 230, 214, 0.22);
+}
+
+.subject-chip svg {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.about-learning {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: var(--space);
+  margin-top: var(--space);
+}
+
+.skill-tree,
+.languages {
+  min-width: 0;
+}
+
+.skill-tree__diagram {
+  padding-top: 0.4rem;
+}
+
+.skill-tree__root {
+  position: relative;
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 auto;
+  padding: 0.65rem 1rem;
+  color: var(--ink);
+  font-weight: 650;
+  background: rgba(46, 230, 214, 0.1);
+  border: 1px solid var(--line-strong);
+}
+
+.skill-tree__root::after {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  height: 0.8rem;
+  border-left: 1px solid var(--line-strong);
+  content: "";
+  pointer-events: none;
+}
+
+.skill-tree__root svg,
+.skill-node svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.skill-tree__branches {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 0;
+  padding: 1.7rem 0 0;
+  list-style: none;
+}
+
+.skill-tree__branches::before,
+.skill-tree__branches::after,
+.skill-node::before {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+}
+
+.skill-tree__branches::before {
+  top: 0;
+  left: 50%;
+  height: 0.8rem;
+  border-left: 1px solid var(--line-strong);
+}
+
+.skill-tree__branches::after {
+  top: 0.8rem;
+  right: 25%;
+  left: 25%;
+  border-top: 1px solid var(--line-strong);
+}
+
+.skill-node {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem;
+  background: rgba(46, 230, 214, 0.045);
+  border: 1px solid var(--line);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.skill-node::before {
+  top: -0.9rem;
+  left: 50%;
+  height: 0.8rem;
+  border-left: 1px solid var(--line-strong);
+}
+
+.skill-node:hover,
+.language-card:hover,
+.favorite-card:hover {
+  border-color: var(--line-strong);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  transform: translateY(-3px);
+}
+
+.skill-node strong,
+.skill-node small {
+  display: block;
+}
+
+.skill-node strong {
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.skill-node small {
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.language-card {
+  display: flex;
+  min-width: 0;
+  min-height: 4.7rem;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.7rem;
+  color: var(--muted);
+  background: rgba(46, 230, 214, 0.045);
+  border: 1px solid var(--line);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.language-card svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.language-card small {
+  display: block;
+  margin-top: 0.1rem;
+  color: var(--dim);
+  font-size: 0.72rem;
+}
+
+.favorites {
+  margin-top: var(--space);
+}
+
+.favorite-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.favorite-card {
+  display: flex;
+  min-width: 0;
+  min-height: 10rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  padding: 0.9rem;
+  background: rgba(13, 24, 36, 0.94);
+  border: 1px solid var(--line);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.favorite-card svg {
+  width: 1.65rem;
+  height: 1.65rem;
+  margin-bottom: 0.25rem;
+  fill: none;
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.favorite-card__type {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.63rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.favorite-card strong {
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.favorite-card small {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
 .note-grid,
 .project-grid {
   display: grid;
@@ -640,8 +1012,38 @@ dd.placeholder {
 @media (max-width: 800px) {
   .hero,
   .profile,
-  .home-details {
+  .home-details,
+  .about-learning {
     grid-template-columns: 1fr;
+  }
+
+  .education-timeline {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .education-timeline::before {
+    top: 0.65rem;
+    right: auto;
+    bottom: 0.65rem;
+    left: 0.65rem;
+    border-top: 0;
+    border-left: 1px solid var(--line-strong);
+  }
+
+  .education-step {
+    padding: 0 0 0 2rem;
+  }
+
+  .education-step__marker {
+    top: 50%;
+    left: 0.65rem;
+    transform: translate(-50%, -50%);
+  }
+
+  .education-step__card {
+    min-height: 0;
   }
 
   .home-identity {
@@ -694,6 +1096,10 @@ dd.placeholder {
 @media (max-width: 520px) {
   .home-identity {
     grid-template-columns: 1fr;
+  }
+
+  .favorite-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .player-stats__grid {

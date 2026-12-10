@@ -1,6 +1,6 @@
 # SITE 1101 Personal Portfolio
 
-A personal portfolio website for Qabil Huseynli with a dark, neon-turquoise, game-style interface. The Home page features a brief introduction, personal interests, and player statistics. The About page includes a character profile, education progression, programming skill tree, languages, and personal favorites. The Projects page presents three SITE 1101 Team 50 projects as RPG-style quest cards. The interactive RPG game remains for later development.
+A personal portfolio website for Qabil Huseynli with a dark, neon-turquoise, game-style interface. The Home page features a brief introduction, personal interests, and player statistics. The About page includes a character profile, education progression, programming skill tree, languages, personal favorites, and the interactive "Explore My Portfolio" quest system. The Projects page presents three SITE 1101 Team 50 projects as RPG-style quest cards. The interactive RPG game remains for later development.
 
 The portrait remains a placeholder. Do not add invented biography text or project details.
 
@@ -12,6 +12,7 @@ about.html          About page: character profile, education, programming, langu
 projects.html       Three Team 50 project quest cards
 css/styles.css      Shared layout, color, and responsive rules
 js/main.js          Mobile menu behavior for the shared navigation
+js/portfolio-quests.js About-page quest progress, persistence, and achievement
 images/             Portrait placeholder and favicon
 ```
 
@@ -21,7 +22,7 @@ Each HTML file is a complete page. The header and footer are copied onto every p
 
 `css/styles.css` is linked from every page. It provides the dark HUD layout, the turquoise accent, the panel frames, and the desktop and mobile layouts. At narrow widths the navigation links move into a menu opened by the Menu button.
 
-`js/main.js` only opens and closes that menu. It sets `aria-expanded` on the button, closes the menu after a link is chosen, and closes it on Escape or when the window becomes wide again. There is no game logic in this file.
+`js/main.js` opens and closes the shared navigation menu. The About page loads `js/portfolio-quests.js` separately for the "Explore My Portfolio" feature: four quests reveal the matching profile details, award 25 XP once each, and save completion progress in `localStorage`. Completing all four quests unlocks the "Portfolio Explorer" achievement. Visitors can reset their saved adventure from the About page. The full interactive RPG game is not included.
 
 The GitHub icon in the header, and the GitHub link in the footer, both open this repository:
 

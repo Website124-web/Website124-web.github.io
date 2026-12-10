@@ -1,13 +1,13 @@
 # SITE 1101 Personal Portfolio
 
-A personal portfolio website with a dark, neon-turquoise, game-style interface. This stage is a static site built with HTML, CSS, and vanilla JavaScript. It does not include the interactive game yet.
+A personal portfolio website for Qabil Huseynli with a dark, neon-turquoise, game-style interface. The Home page features a brief introduction, personal interests, and player statistics. The detailed About and Projects pages remain in development, and the interactive game is not included yet.
 
-Personal details and the portrait are placeholders. Replace the dashed boxes and the portrait file with your own information. Do not leave invented biography text in the pages.
+The portrait remains a placeholder. Do not add invented biography text or project details.
 
 ## Project structure
 
 ```text
-index.html          Home page: name, introduction, photo, and links
+index.html          Home page: introduction, portrait placeholder, interests, and player statistics
 about.html          Profile page: identity fields and longer notes
 projects.html       Three empty project slots
 css/styles.css      Shared layout, color, and responsive rules
@@ -29,7 +29,7 @@ https://github.com/website124-web/website124-web.github.io
 
 ## Placeholders
 
-- Bracketed text inside a dashed box, such as `[Your name]`, is a slot for your own words.
+- Bracketed text inside a dashed box on the About and Projects pages is a slot for your own words.
 - `images/portrait-placeholder.svg` is a labeled frame, not a photograph. Replace it when you have a photo you want to publish.
 - Project slots 01–03 are empty cards. Add a real title, description, technologies, and URL only when you have that project.
 

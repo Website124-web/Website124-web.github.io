@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home · Portfolio</title>
-  <meta name="description" content="Personal portfolio home page for SITE 1101. Personal details are placeholders.">
+  <meta name="description" content="Qabil Huseynli, a first-year Computer Science student at ADA University.">
   <meta name="theme-color" content="#071016">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
@@ -19,7 +19,7 @@
         <span class="brand__mark" aria-hidden="true"></span>
         <span>
           <span class="brand__kicker">Portfolio</span>
-          <span class="brand__name"><span class="placeholder">[Your name]</span></span>
+          <span class="brand__name">Qabil Huseynli</span>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -44,41 +44,78 @@
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <aside class="panel">
+    <section class="hero home-hero" aria-labelledby="hero-title">
+      <aside class="panel home-identity">
         <figure class="photo-slot">
           <img src="images/portrait-placeholder.svg" width="480" height="600" alt="Photograph placeholder. Replace this image with your own photo.">
-          <figcaption>Photograph placeholder. Save your photo in the images folder and update this path.</figcaption>
+          <figcaption>Photograph placeholder</figcaption>
         </figure>
-        <dl class="stat-list">
-          <div>
-            <dt>Year of study</dt>
-            <dd class="placeholder">[Your year of study]</dd>
-          </div>
-          <div>
-            <dt>Field</dt>
-            <dd class="placeholder">[Your program or major]</dd>
-          </div>
-          <div>
-            <dt>Location</dt>
-            <dd class="placeholder">[City or campus you want to show]</dd>
-          </div>
-        </dl>
+        <div class="level-card">
+          <p class="eyebrow">Current level</p>
+          <p class="level-card__number">Level 01</p>
+          <p class="level-card__detail">First year · ADA University</p>
+        </div>
       </aside>
 
-      <div class="panel">
+      <div class="panel home-intro">
         <p class="eyebrow">SITE 1101 · Personal portfolio</p>
-        <h1 id="hero-title"><span class="placeholder">[Your name]</span></h1>
-        <p class="lede placeholder">[A short introduction: who you are and what you want visitors to know first.]</p>
+        <h1 id="hero-title">Qabil Huseynli</h1>
+        <p class="lede">My name is Qabil. I am a first-year student at ADA University, majoring in Computer Science.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="about.html">Open profile</a>
           <a class="btn" href="projects.html">View projects</a>
         </div>
-        <section class="objective" aria-labelledby="objective-title">
-          <h2 id="objective-title">Current objective</h2>
-          <p class="placeholder">[Write one sentence about the goal of this portfolio.]</p>
-        </section>
+        <div class="objective">
+          <p class="eyebrow">Future objective</p>
+          <p>I want to work in an area related to data science or applied mathematics.</p>
+        </div>
       </div>
+    </section>
+
+    <section class="home-details" aria-label="Personal interests and statistics">
+      <section class="panel player-stats" aria-labelledby="player-stats-title">
+        <p class="eyebrow">Player statistics</p>
+        <h2 id="player-stats-title">Stats</h2>
+        <div class="player-stats__grid">
+          <div class="player-stat">
+            <span class="player-stat__label">Chess rating</span>
+            <strong>1570</strong>
+          </div>
+          <div class="player-stat">
+            <span class="player-stat__label">Rubik's cube record</span>
+            <strong>23 <span>seconds</span></strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="hobbies" aria-labelledby="hobbies-title">
+        <div class="section-heading">
+          <p class="eyebrow">Outside the classroom</p>
+          <h2 id="hobbies-title">Hobbies</h2>
+        </div>
+        <ul class="hobby-grid">
+          <li class="hobby-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v17H7.5A2.5 2.5 0 0 0 5 21.5zM5 4.5v17M8 6h8M8 9h8"/></svg>
+            <span>Reading</span>
+          </li>
+          <li class="hobby-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m10 9 5 3-5 3z"/></svg>
+            <span>Watching films</span>
+          </li>
+          <li class="hobby-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 7 3 2-1 4h-4L8 9m2 4-2 4m6-4 3 4m-2-8 3-1"/></svg>
+            <span>Football</span>
+          </li>
+          <li class="hobby-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21h10M9 21v-3h6v3M8 18l1-5h6l1 5M9 13l-2-3 2-2 3 2 3-2 2 2-2 3M12 10V4m-2 0h4"/></svg>
+            <span>Chess</span>
+          </li>
+          <li class="hobby-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9m-4-16 8 4.5"/></svg>
+            <span>Solving Rubik's cubes</span>
+          </li>
+        </ul>
+      </section>
     </section>
   </main>
 
@@ -86,7 +123,7 @@
   <footer class="site-footer">
     <div class="site-footer__inner">
       <div>
-        <p><span class="placeholder">[Your name]</span> · SITE 1101 portfolio</p>
+        <p>Qabil Huseynli · SITE 1101 portfolio</p>
         <p>Text in dashed boxes and the portrait frame are placeholders. Replace them with your own information and photograph.</p>
       </div>
       <a href="https://github.com/website124-web/website124-web.github.io" target="_blank" rel="noopener noreferrer">GitHub repository (opens in a new tab)</a>
